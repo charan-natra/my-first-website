@@ -14,7 +14,7 @@ function App() {
       </nav>
 
       <section id="home" className="hero">
-        <h1>Hello, I'm a Developer!</h1>
+        <h1>Hello, I am Charan </h1>
         <p>
           Welcome to my first deployed website.
           I'm learning Full Stack Development.
