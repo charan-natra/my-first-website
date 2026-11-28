@@ -25,12 +25,25 @@ function App() {
       </section>
 
       <section id="about" className="about">
-        <h2>About Me</h2>
-        <p>
-          I enjoy building websites and learning
-          new technologies.
-        </p>
-      </section>
+  <h2>About Me</h2>
+
+  <p>
+    I am passionate about software development,
+    web technologies and problem solving.
+  </p>
+
+  <div className="skills">
+    <h3>My Skills</h3>
+
+    <ul>
+      <li>Java</li>
+      <li>Python</li>
+      <li>React</li>
+      <li>JavaScript</li>
+      <li>SQL</li>
+    </ul>
+  </div>
+</section>
 
       <section id="contact" className="contact">
         <h2>Contact Me</h2>
